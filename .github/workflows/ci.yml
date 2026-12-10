@@ -25,6 +25,6 @@ jobs:
     # (the migration replay is a no-op here, there is no supabase directory).
     # paullorb/cicd is public now, so this public repository can call it like
     # every other one. No secrets. CI_LABELS routes it to a hosted runner.
-    uses: paullorb/cicd/.github/workflows/app-ci.yml@e2ebcf62ea49a2645ed87ae89e417e42385ae368
+    uses: paullorb/cicd/.github/workflows/app-ci.yml@a90c7c9f00ef602382675d1c782e8172fcb745f1
     with:
       node_version_file: .nvmrc
